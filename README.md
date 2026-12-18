@@ -1,5 +1,3 @@
-# incident-response-playbook
-Enterprise-grade Incident Response Playbook (Ransomware Edition) aligned with NIST SP 800-61 and MITRE ATT&amp;CK.
 # Incident Response Playbook — Ransomware Edition
 
 A structured, enterprise-grade Incident Response (IR) Playbook aligned with **NIST SP 800-61** and the **MITRE ATT&CK** framework.
@@ -8,7 +6,8 @@ A structured, enterprise-grade Incident Response (IR) Playbook aligned with **NI
 **Date:** December 18, 2026  
 
 ## Playbook Document
-📄 **[View Full Incident Response Playbook (PDF)](./incident_response_playbook.pdf)**
+📄 **[View Full Incident Response Playbook (PDF)](https://github.com/psvswaroop/incident-response-playbook/blob/main/Incident%20Response%20Playbook%20-%20Ransomware%20Edition.pdf)**
+
 ## What's Included
 * **Executive Summary & Governance:** Scope, Severity Classification Matrix (SEV-1 to SEV-4), and RACI Matrix.
 * **End-to-End IR Lifecycle:** Step-by-step procedures across Preparation, Detection & Analysis, Containment, Eradication & Recovery, and Post-Incident Activity.
